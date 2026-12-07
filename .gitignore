@@ -1,0 +1,9 @@
+# Nunca subir datos reales
+datos/reales/
+*.xlsx
+*.xlsm
+__pycache__/
+.pytest_cache/
+*.egg-info/
+salidas/
+.venv/
