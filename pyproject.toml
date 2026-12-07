@@ -1,0 +1,9 @@
+[project]
+name = "evaluacion-ortodoncia"
+version = "0.1.0"
+description = "Revisión automática y rúbrica unificada para reportes clínicos de residentes de Ortodoncia"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

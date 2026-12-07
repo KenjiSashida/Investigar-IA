@@ -1,0 +1,5 @@
+id_paciente,id_alumno,id_profesor,fecha_ingreso,diagnostico_breve,aparatologia,fase,estado
+EXP-2026-0001,R2-01,P01,2026-03-10,Clase II div 1 apiñamiento moderado,Brackets MBT 0.022,Alineación y nivelación,activo
+EXP-2026-0002,R2-01,P01,2026-04-02,Clase I mordida abierta anterior,Brackets MBT 0.022,Diagnóstico y registros,activo
+EXP-2026-0003,R2-01,P02,2026-02-15,Clase III esquelética leve,Máscara facial,Ortopedia / fase interceptiva,activo
+EXP-2026-0004,R2-02,P01,2026-05-20,Clase I apiñamiento severo,Brackets Roth 0.018,Plan de tratamiento,activo

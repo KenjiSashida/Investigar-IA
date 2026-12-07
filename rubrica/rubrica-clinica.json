@@ -1,0 +1,21 @@
+{
+  "version": "0.1",
+  "escala": { "min": 1, "max": 4 },
+  "criterios": [
+    { "id": "C1", "nombre": "Entrega puntual del reporte", "peso": 10, "fuente": "auto" },
+    { "id": "C2", "nombre": "Cobertura y completitud del registro de pacientes", "peso": 15, "fuente": "auto" },
+    { "id": "C3", "nombre": "Diagnóstico y plan de tratamiento fundamentados", "peso": 20, "fuente": "profesor" },
+    { "id": "C4", "nombre": "Evolución documentada con evidencia", "peso": 15, "fuente": "auto+profesor" },
+    { "id": "C5", "nombre": "Toma de decisiones clínicas y biomecánica", "peso": 20, "fuente": "profesor" },
+    { "id": "C6", "nombre": "Seguimiento de las indicaciones del profesor", "peso": 10, "fuente": "auto+profesor" },
+    { "id": "C7", "nombre": "Profesionalismo, bioseguridad y trato al paciente", "peso": 10, "fuente": "profesor" }
+  ],
+  "reglas_auto": {
+    "dias_gracia_C1": 2,
+    "cobertura_nivel": { "4": 1.0, "3": 0.8, "2": 0.5 },
+    "min_caracteres_avances": 80,
+    "min_caracteres_objetivos": 40,
+    "periodos_sin_cambio_fase_alerta": 3,
+    "ajuste_maximo_profesor": 1
+  }
+}
