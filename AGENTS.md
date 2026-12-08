@@ -39,6 +39,8 @@ PYTHONPATH=src python -m evaluacion_ortodoncia --datos datos/ejemplo --periodo 2
 | `plantillas/reporte-pacientes.md` | Preguntas del Google Form |
 | `rubrica/rubrica-clinica.md` / `.json` | Rúbrica unificada (el JSON es lo que lee el código) |
 | `src/evaluacion_ortodoncia/` | Librería |
+| `src/evaluacion_ortodoncia/nucleo_comun.py` | Núcleo Común (D1–D5, Nivel 1 y concentrado Nivel 2) |
+| `src/evaluacion_ortodoncia/captura_docentes.py`, `concentrado.py`, `plantillas_captura.py` | Rúbricas de docentes en Drive compartido (ver `docs/captura-drive.md`) |
 | `tests/` | Pruebas `pytest` |
 | `.agent/rules/`, `.agent/workflows/` | Reglas y flujos para Antigravity |
 
@@ -50,7 +52,7 @@ PYTHONPATH=src python -m evaluacion_ortodoncia --datos datos/ejemplo --periodo 2
 5. El profesor puede ajustar ±1 nivel en C4 y C6, con comentario obligatorio.
 
 ## Siguientes tareas sugeridas
-- [ ] Leer las respuestas directamente del Google Sheet con `gspread` (cuenta de servicio institucional).
+- [x] Captura de rúbricas docentes en Drive y concentrado en una computadora (`docs/captura-drive.md`).
 - [ ] Alerta de pacientes estancados (misma fase ≥ 3 periodos) usando el histórico de reportes.
 - [ ] Integrar la rúbrica teórica (tareas y artículos) y el peso clínica/teoría.
 - [ ] Notebook `notebooks/01_exploracion.ipynb` para el avance de exploración de la maestría.
