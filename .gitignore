@@ -7,3 +7,6 @@ __pycache__/
 *.egg-info/
 salidas/
 .venv/
+credentials*.json
+authorized_user*.json
+plantillas_drive/
